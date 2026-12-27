@@ -1,11 +1,92 @@
 $header-bg: $purple;
 $header-link-color: $white;
+$nav-font: $josefin;
+$nav-link-hover: $green;
 
 header{
     padding: 30px 0;
     background-color: $header-bg;
 }
 
+.branding{
+    text-align: center;
+    a{
+        color: $header-link-color;
+    }
+}
+nav{
+    ul{
+        list-style: none;
+        padding-left: 0;
+        li{
+            a{
+                display: block;
+                padding: 5px 0;
+                color: $header-link-color;
+                text-align: center;
+                font-family: $nav-font;
+                text-transform: uppercase;
+                font-weight: $font-bold;
+                &:hover,
+                    &.active{
+                    color: $nav-link-hover;
+                }
+            }
+            /*a:hover{
+                color: $nav-link-hover;
+            } moze ovako*/
+        }
+    }
+}
+
+@media(min-width:768px){
+    header{
+        .container{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+            nav{
+                ul{
+                    display: flex;
+
+                    li{
+                        a{
+                            padding: 5px 10px;
+                        }
+                    }
+                }
+                //ul end
+            }
+            //nav end
+        }
+        //cont end
+    }
+    //end heaeder
+}
+
+@media(min-width:992px){
+    header{
+        .container{
+            nav{
+                ul{
+                    li{
+                        a{
+                            padding: 5px 15px;
+                        }
+                    }
+                }
+                //ul end
+            }
+            //nav end
+        }
+        //cont end
+    }
+    //end heaeder
+}
+
+
+/*
 header a{
     color: $header-link-color
-}
+}*/
