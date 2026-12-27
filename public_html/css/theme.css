@@ -15,30 +15,48 @@
   background-color: #444444;
   color: #ffffff;
 }
+.btn-default:hover {
+  background-color: rgb(16.6666666667%, 16.6666666667%, 16.6666666667%);
+}
 
 .btn-danger {
   background-color: #a83242;
   color: #ffffff;
+}
+.btn-danger:hover {
+  background-color: rgb(50.4695089045%, 15.020687174%, 19.8273070696%);
 }
 
 .btn-success {
   background-color: #32a844;
   color: #ffffff;
 }
+.btn-success:hover {
+  background-color: rgb(15.020687174%, 50.4695089045%, 20.4281345566%);
+}
 
 .btn-warning {
   background-color: #a87332;
   color: #ffffff;
+}
+.btn-warning:hover {
+  background-color: rgb(50.4695089045%, 34.5475805001%, 15.020687174%);
 }
 
 .btn-info {
   background-color: #32a897;
   color: #ffffff;
 }
+.btn-info:hover {
+  background-color: rgb(15.020687174%, 50.4695089045%, 45.3624752653%);
+}
 
 .btn-dark {
   background-color: #000000;
   color: #ffffff;
+}
+.btn-dark:hover {
+  background-color: rgb(30%, 30%, 30%);
 }
 
 /* Font property */
@@ -416,7 +434,7 @@ nav ul li a {
   font-weight: 700;
 }
 nav ul li a:hover, nav ul li a.active {
-  color: #32a844;
+  color: rgb(7.3914382507%, 97.5105225336%, 21.3325120624%) !important;
 }
 nav ul li {
   /*a:hover{
@@ -503,7 +521,7 @@ footer ul a {
   font-size: 1.8rem;
 }
 footer ul a:hover, footer ul a.active {
-  color: #32a844;
+  color: rgb(36.6060979366%, 98.2958628478%, 46.1492659891%) !important;
 }
 footer .copyright {
   color: #ffffff;
