@@ -486,14 +486,36 @@ Click nbfs://nbhost/SystemFileSystem/Templates/ClientSide/style.scss to edit thi
   background-color: #ffffff;
 }
 
-/*
-Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
-Click nbfs://nbhost/SystemFileSystem/Templates/ClientSide/style.scss to edit this template
-*/
-/*
-    Created on : Dec 15, 2026, 2:23:56 PM
-    Author     : Velimir
-*/
+.course-section {
+  padding: 50px 0;
+}
+.course-section table {
+  border: 1px solid #000000;
+  border-collapse: collapse;
+  width: 100%;
+}
+.course-section table caption {
+  text-align: left;
+  font-style: italic;
+}
+.course-section table th, .course-section table td {
+  border: 1px solid #000000;
+  padding: 10px 5px;
+}
+.course-section table thead {
+  background-color: #Ba059e;
+}
+.course-section table thead th {
+  color: #ffffff;
+  border: 1px solid #ffffff;
+}
+.course-section table tbody tr:nth-of-type(even) {
+  background-color: #ffffff;
+}
+.course-section table tbody tr:hover {
+  background-color: rgb(78.3333333333%, 78.3333333333%, 78.3333333333%);
+}
+
 /*
 Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
 Click nbfs://nbhost/SystemFileSystem/Templates/ClientSide/style.scss to edit this template
