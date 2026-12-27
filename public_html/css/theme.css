@@ -451,9 +451,37 @@ footer {
   padding: 30px 0;
   background-color: #Ba059e;
 }
-
-footer a, footer p {
+footer ul {
+  list-style: none;
+  padding-left: 0;
+  margin-bottom: 30px;
+}
+footer ul a {
+  display: block;
+  padding: 5px 0;
+  text-align: center;
+  font-family: "Josefin Sans", sans-serif;
+  font-weight: 700;
   color: #ffffff;
+  font-size: 1.8rem;
+}
+footer ul a:hover, footer ul a.active {
+  color: #32a844;
+}
+footer .copyright {
+  color: #ffffff;
+  text-align: center;
+}
+
+@media (min-width: 768px) {
+  footer ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  footer ul a {
+    padding: 5px 20px !important;
+  }
 }
 
 /*# sourceMappingURL=theme.css.map */
